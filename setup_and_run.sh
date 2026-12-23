@@ -1,4 +1,12 @@
 #!/usr/bin/env bash
+# ==============================================================================
+# Project     : edgeR-assignment3
+# File        : setup_and_run.sh
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # Usage (from inside the edgeR-assignment3 folder):
 #   bash setup_and_run.sh          # install everything + build PDF
 #   bash setup_and_run.sh --run    # only rebuild the PDF (after first setup)
